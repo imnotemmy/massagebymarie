@@ -240,14 +240,14 @@ Thank you!`
               </div>
 
               <div className="grid gap-3 sm:grid-cols-2">
-                <button
+                {/* <button
                   type="button"
                   onClick={handleWhatsAppClick}
                   className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 font-semibold text-primary-foreground transition hover:bg-primary/90"
                 >
                   <MessageCircle className="h-5 w-5" />
                   WhatsApp
-                </button>
+                </button> */}
 
                 <button
                   type="button"
