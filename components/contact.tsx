@@ -72,7 +72,7 @@ Thank you!`
                 <div>
                   <p className="font-semibold text-foreground">Phone</p>
                   <p className="text-foreground/70 transition-colors group-hover:text-primary">
-                    +1 (304) 629-0581
+                    +1 (806) 401-3341
                   </p>
                 </div>
               </a>
