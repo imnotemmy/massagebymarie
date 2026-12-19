@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { Mail, Phone, Clock, MessageCircle, MessageSquareText } from 'lucide-react'
 
 export default function Contact() {
-  const chatPhone = '+13046290581'
+  const chatPhone = '+18064013341'
 
   const [formData, setFormData] = useState({
     name: '',
@@ -105,7 +105,7 @@ Thank you!`
                 </div>
               </div>
 
-              {/* <div className="space-y-4 rounded-2xl border border-border bg-background/70 p-5 shadow-sm">
+               <div className="space-y-4 rounded-2xl border border-border bg-background/70 p-5 shadow-sm">
                 <div>
                   <p className="text-sm font-medium uppercase tracking-widest text-primary">
                     Book via Chat
@@ -137,7 +137,7 @@ Thank you!`
                     <span className="font-medium">SMS / Text</span>
                   </button>
                 </div>
-              </div> */}
+              </div> 
             </div>
           </div>
 
@@ -240,14 +240,14 @@ Thank you!`
               </div>
 
               <div className="grid gap-3 sm:grid-cols-2">
-                {/* <button
+                <button
                   type="button"
                   onClick={handleWhatsAppClick}
                   className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 font-semibold text-primary-foreground transition hover:bg-primary/90"
                 >
                   <MessageCircle className="h-5 w-5" />
                   WhatsApp
-                </button> */}
+                </button>
 
                 <button
                   type="button"
